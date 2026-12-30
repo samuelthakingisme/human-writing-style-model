@@ -1,0 +1,72 @@
+{
+  "version": "v2_domain_agnostic_style",
+  "ensemble_weights": {
+    "pytorch_stylenet": 0.4,
+    "lightgbm": 0.35,
+    "ngram_logistic": 0.25
+  },
+  "test_roc_auc": 0.9938,
+  "test_accuracy": 0.9795,
+  "test_f1": 0.9838,
+  "test_precision": 0.9806,
+  "test_recall": 0.987,
+  "component_test_aucs": {
+    "pytorch_stylenet": 0.9904,
+    "lightgbm": 0.9949,
+    "ngram_logistic": 0.99
+  },
+  "heldout_v1_ai_draft_detection_rate": 0.9643,
+  "heldout_v1_ai_draft_mean_p_human": 0.0845,
+  "heldout_pre2022_human_paper_pass_rate": 0.9412,
+  "heldout_pre2022_human_paper_mean_p_human": 0.9102,
+  "top_stylometric_feature_importances": [
+    [
+      "banned_words_per_1k",
+      134
+    ],
+    [
+      "paren_per_1k",
+      130
+    ],
+    [
+      "em_dash_per_1k",
+      96
+    ],
+    [
+      "human_lm_cross_entropy",
+      93
+    ],
+    [
+      "throat_opener_ratio",
+      90
+    ],
+    [
+      "type_token_ratio",
+      76
+    ],
+    [
+      "unusual_unicode_per_1k",
+      59
+    ],
+    [
+      "avg_word_len",
+      55
+    ],
+    [
+      "prose_glyph_per_1k",
+      50
+    ],
+    [
+      "semicolon_per_1k",
+      44
+    ],
+    [
+      "comma_per_sent",
+      37
+    ],
+    [
+      "std_sent_len",
+      32
+    ]
+  ]
+}
