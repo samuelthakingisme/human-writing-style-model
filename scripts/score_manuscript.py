@@ -45,12 +45,16 @@ from pangram_rules import (
 from style_models import HumanTrigramLM, StyleNet, normalize_for_style  # noqa: F401
 
 DEFAULT_GITHUB_REPO = os.environ.get("STYLE_MODEL_GITHUB_REPO", "samuelthakingisme/human-writing-style-model")
+DEFAULT_GDRIVE_FILE_IDS = {
+    "stylenet_pytorch.pt": "1io6L8FD567rkWz75eDrhgsVYSQFMgk4z",
+    "style_ensemble_bundle.joblib": "1pNfII-qTgRU9omvTYum8MCVqjYjUKaoE",
+}
 DEFAULT_CACHE_DIR = Path.home() / ".cache" / "human-writing-style-model"
 REQUIRED_ARTIFACTS = ["stylenet_pytorch.pt", "style_ensemble_bundle.joblib"]
 
 
 def ensure_artifacts(artifacts_dir: Path | None, github_repo: str = DEFAULT_GITHUB_REPO) -> Path:
-    """Locate pre-trained model weights locally, or download them from GitHub into cache."""
+    """Locate pre-trained weights locally, or auto-download from GitHub or Google Drive into cache."""
     candidates = []
     if artifacts_dir is not None:
         candidates.append(artifacts_dir)
@@ -63,32 +67,56 @@ def ensure_artifacts(artifacts_dir: Path | None, github_repo: str = DEFAULT_GITH
 
     target = artifacts_dir if artifacts_dir is not None else DEFAULT_CACHE_DIR
     target.mkdir(parents=True, exist_ok=True)
-    print(f"Downloading pre-trained style model weights from github.com/{github_repo} -> {target} ...", flush=True)
+    print(f"Downloading pre-trained style model weights -> {target} ...", flush=True)
 
     for fn in REQUIRED_ARTIFACTS:
         dest = target / fn
         if dest.exists():
             continue
+        downloaded = False
+        # 1. Try public GitHub raw URL
         raw_url = f"https://raw.githubusercontent.com/{github_repo}/main/artifacts/{fn}"
         try:
             urllib.request.urlretrieve(raw_url, dest)
-            if dest.stat().st_size < 1024:
-                raise RuntimeError(f"Downloaded file too small: {dest.stat().st_size} bytes")
+            if dest.stat().st_size > 1024:
+                downloaded = True
+            else:
+                dest.unlink()
         except Exception:
             if dest.exists():
                 dest.unlink()
-            # Fallback to authenticated GitHub CLI (works for private repos too)
+
+        # 2. Try authenticated GitHub CLI (works for private repos)
+        if not downloaded:
             res = subprocess.run(
                 ["gh", "api", f"repos/{github_repo}/contents/artifacts/{fn}", "-H", "Accept: application/vnd.github.raw+json"],
                 capture_output=True,
             )
             if res.returncode == 0 and len(res.stdout) > 1024:
                 dest.write_bytes(res.stdout)
-            else:
-                raise RuntimeError(
-                    f"Could not download {fn} from {github_repo}. "
-                    f"Pass --artifacts-dir <dir> or train locally via train_style_model.py."
-                )
+                downloaded = True
+
+        # 3. Fallback: download from user's Google Drive backup via gdrive CLI
+        if not downloaded and fn in DEFAULT_GDRIVE_FILE_IDS:
+            fid = DEFAULT_GDRIVE_FILE_IDS[fn]
+            gdrive_bin = "/opt/antigravity/plugins/gdrive/skills/gdrive/scripts/gdrive"
+            if not Path(gdrive_bin).exists():
+                gdrive_bin = "gdrive"
+            res = subprocess.run(
+                [gdrive_bin, "readonly", "download", fid, "--out", str(dest)],
+                capture_output=True,
+                text=True,
+            )
+            if res.returncode == 0 and dest.exists() and dest.stat().st_size > 1024:
+                downloaded = True
+            elif dest.exists():
+                dest.unlink()
+
+        if not downloaded:
+            raise RuntimeError(
+                f"Could not download {fn} from GitHub ({github_repo}) or Google Drive. "
+                f"Pass --artifacts-dir <dir> or train locally via train_style_model.py."
+            )
     return target
 
 

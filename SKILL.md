@@ -59,7 +59,7 @@ Executable scripts in `./scripts/`:
 
 ### Phase 1: Ensure Environment & Pre-Trained Style Model Weights
 1. Confirm Python dependencies (`torch`, `lightgbm`, `scikit-learn`, `scipy`, `joblib`, `numpy`, `pymupdf`) are installed (`pip install` any missing packages).
-2. `scripts/score_manuscript.py` automatically downloads the pre-trained domain-agnostic forensic style ensemble (`stylenet_pytorch.pt` + `style_ensemble_bundle.joblib`, `0.9938` held-out test ROC-AUC) from `https://github.com/samuelthakingisme/human-writing-style-model` into `~/.cache/human-writing-style-model/` on its first run.
+2. `scripts/score_manuscript.py` automatically downloads the pre-trained domain-agnostic forensic style ensemble (`stylenet_pytorch.pt` + `style_ensemble_bundle.joblib`, `0.9938` held-out test ROC-AUC) into `~/.cache/human-writing-style-model/` on first run, trying GitHub (`samuelthakingisme/human-writing-style-model`) first and seamlessly falling back to the user's Google Drive weights folder (`Human_Writing_Style_Model_Weights`, ID `1Mj9wP3aNtm-6izw_I0jDpymjzRcIfcXJ`) via `gdrive readonly download`.
 3. **Only if the user asks to train or retrain a fresh style model** on a new corpus (e.g., a domain-specific collection of human papers + a compressed Wikipedia dump `.xml.bz2`), run:
    ```bash
    python3 ./scripts/train_style_model.py \
