@@ -1,0 +1,18 @@
+{
+  "total_verified_documents": 1060,
+  "total_size_mb": 1651.49,
+  "topup_elapsed_sec": 93.1,
+  "by_category": {
+    "styling_guides": 69,
+    "official_reports": 323,
+    "academic_papers": 345,
+    "consulting_decks": 81,
+    "word_docs": 242
+  },
+  "by_format": {
+    "pdf": 750,
+    "article_md": 54,
+    "pptx": 14,
+    "docx": 242
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "drive_folder_name": "Human_Writing_Style_Model_Weights",
+  "drive_folder_id": "1Mj9wP3aNtm-6izw_I0jDpymjzRcIfcXJ",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1Mj9wP3aNtm-6izw_I0jDpymjzRcIfcXJ",
+  "writing_style_model": {
+    "stylenet_pytorch.pt": "1io6L8FD567rkWz75eDrhgsVYSQFMgk4z",
+    "style_ensemble_bundle.joblib": "1pNfII-qTgRU9omvTYum8MCVqjYjUKaoE",
+    "training_metrics.json": "1DIFTMhyoYGqKHLWDIEcC9b_-Rdu_Ysho"
+  },
+  "document_design_model": {
+    "docdesign_pytorch.pt": "1-MFSWt_S3CQKtpLBSJ06QngsxqZtrvRb",
+    "docdesign_ensemble_bundle.joblib": "1kORi5QZVFReOmqgiCY-gOgoBcW_W711S",
+    "design_priors.json": "1esb1hbS8mmlnehGOhdrHxpiax-ld8u6G",
+    "design_training_metrics.json": "1HLT6qrF-jfokc8zyysZ6CgpL6TwjKrQU"
+  }
+}

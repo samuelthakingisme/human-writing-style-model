@@ -1,0 +1,121 @@
+{
+  "real_corpus_total": 1006,
+  "train_real": 804,
+  "train_augmented_total": 1608,
+  "heldout_real_test": 202,
+  "feature_dim": 50,
+  "elapsed_sec": 27.3,
+  "archetype_classification_real_test": {
+    "pytorch_acc": 0.9406,
+    "lgbm_acc": 0.9554,
+    "ensemble_acc": 0.9554,
+    "ensemble_macro_f1": 0.7679
+  },
+  "overall_quality_real_test": {
+    "pytorch_r2": 0.8756,
+    "pytorch_mae": 2.483,
+    "lgbm_r2": 0.9379,
+    "lgbm_mae": 1.539,
+    "ensemble_r2": 0.9382,
+    "ensemble_mae": 1.646
+  },
+  "stress_test_defect_separation": {
+    "mean_real_test_score": 84.74,
+    "mean_perturbed_defect_score": 66.95,
+    "mean_quality_drop_on_defects": 17.79
+  },
+  "subscores_real_test": {
+    "typography_score": {
+      "r2": 0.9488,
+      "mae": 2.499
+    },
+    "geometry_score": {
+      "r2": 0.9096,
+      "mae": 2.18
+    },
+    "color_uniformity_score": {
+      "r2": 0.9416,
+      "mae": 2.404
+    },
+    "structure_table_score": {
+      "r2": 0.9634,
+      "mae": 2.13
+    }
+  },
+  "monochrome_compliance_real_test_roc_auc": 0.9997,
+  "defect_detectors_roc_auc": {
+    "cramped_margins": 0.9963,
+    "bad_line_measure": 1.0,
+    "bad_body_font_size": 0.9923,
+    "poor_leading": 0.9997,
+    "font_soup": 1.0,
+    "weak_hierarchy": 1.0,
+    "multicolor_prose_bloat": 0.9979,
+    "boxed_grid_tables": 1.0,
+    "overcrowded_layout": 0.9995,
+    "em_dash_violation": 1.0
+  },
+  "mean_defect_roc_auc": 0.9986,
+  "top_15_feature_importances": [
+    [
+      "body_font_size_pt",
+      421
+    ],
+    [
+      "leading_ratio",
+      410
+    ],
+    [
+      "mean_chars_per_line",
+      404
+    ],
+    [
+      "words_per_page",
+      380
+    ],
+    [
+      "vert_rule_per_page",
+      356
+    ],
+    [
+      "em_dash_per_1k_words",
+      355
+    ],
+    [
+      "whitespace_ratio",
+      339
+    ],
+    [
+      "chromatic_text_share",
+      324
+    ],
+    [
+      "h1_to_body_ratio",
+      310
+    ],
+    [
+      "black_text_share",
+      292
+    ],
+    [
+      "distinct_font_families",
+      287
+    ],
+    [
+      "margin_bottom_ratio",
+      284
+    ],
+    [
+      "margin_top_ratio",
+      248
+    ],
+    [
+      "visual_colorfulness_hs",
+      245
+    ],
+    [
+      "margin_right_ratio",
+      233
+    ]
+  ]
+}

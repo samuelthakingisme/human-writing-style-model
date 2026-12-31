@@ -1,0 +1,1213 @@
+{
+  "corpus_size": 1006,
+  "archetypes": {
+    "style_manual": {
+      "count": 15,
+      "mean_quality_score": 82.35,
+      "elite_top20_min_score": 86.04,
+      "monochrome_compliance_rate": 0.4,
+      "corpus_distribution": {
+        "aspect_ratio": {
+          "p25": 0.7071,
+          "median": 0.7727,
+          "p75": 0.8149
+        },
+        "margin_left_ratio": {
+          "p25": 0.0784,
+          "median": 0.1177,
+          "p75": 0.1339
+        },
+        "margin_right_ratio": {
+          "p25": 0.0752,
+          "median": 0.114,
+          "p75": 0.1262
+        },
+        "margin_top_ratio": {
+          "p25": 0.0373,
+          "median": 0.0547,
+          "p75": 0.093
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0372,
+          "median": 0.0424,
+          "p75": 0.1435
+        },
+        "whitespace_ratio": {
+          "p25": 0.5615,
+          "median": 0.9131,
+          "p75": 0.9386
+        },
+        "body_font_size_pt": {
+          "p25": 9.25,
+          "median": 10.0,
+          "p75": 11.5
+        },
+        "h1_to_body_ratio": {
+          "p25": 1.1955,
+          "median": 1.2632,
+          "p75": 1.7691
+        },
+        "h2_to_body_ratio": {
+          "p25": 0.998,
+          "median": 1.0,
+          "p75": 1.1333
+        },
+        "distinct_font_families": {
+          "p25": 3.5,
+          "median": 4.0,
+          "p75": 8.0
+        },
+        "leading_ratio": {
+          "p25": 1.2321,
+          "median": 1.333,
+          "p75": 1.4301
+        },
+        "mean_chars_per_line": {
+          "p25": 40.5,
+          "median": 67.0,
+          "p75": 73.5
+        },
+        "serif_share": {
+          "p25": 0.0,
+          "median": 0.0019,
+          "p75": 0.7552
+        },
+        "sans_share": {
+          "p25": 0.013,
+          "median": 0.0564,
+          "p75": 0.9797
+        },
+        "black_text_share": {
+          "p25": 0.8854,
+          "median": 0.9531,
+          "p75": 0.9854
+        },
+        "chromatic_text_share": {
+          "p25": 0.0146,
+          "median": 0.0374,
+          "p75": 0.0706
+        },
+        "visual_colorfulness_hs": {
+          "p25": 3.4864,
+          "median": 6.5975,
+          "p75": 16.4037
+        },
+        "booktabs_ratio": {
+          "p25": 0.4353,
+          "median": 0.5843,
+          "p75": 0.7382
+        },
+        "words_per_page": {
+          "p25": 172.95,
+          "median": 230.0,
+          "p75": 290.25
+        },
+        "tables_per_page": {
+          "p25": 0.1,
+          "median": 0.2,
+          "p75": 0.55
+        },
+        "images_per_page": {
+          "p25": 0.0,
+          "median": 0.1,
+          "p75": 0.55
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 3.4827
+        }
+      },
+      "elite_top20_targets": {
+        "aspect_ratio": {
+          "p25": 0.7071,
+          "median": 1.4189,
+          "p75": 1.4444
+        },
+        "margin_left_ratio": {
+          "p25": 0.0784,
+          "median": 0.0822,
+          "p75": 0.121
+        },
+        "margin_right_ratio": {
+          "p25": 0.0507,
+          "median": 0.1154,
+          "p75": 0.1476
+        },
+        "margin_top_ratio": {
+          "p25": 0.0525,
+          "median": 0.0869,
+          "p75": 0.0875
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0398,
+          "median": 0.0428,
+          "p75": 0.1628
+        },
+        "whitespace_ratio": {
+          "p25": 0.5935,
+          "median": 0.6244,
+          "p75": 0.955
+        },
+        "body_font_size_pt": {
+          "p25": 10.0,
+          "median": 12.0,
+          "p75": 14.0
+        },
+        "h1_to_body_ratio": {
+          "p25": 1.2632,
+          "median": 1.836,
+          "p75": 2.1429
+        },
+        "h2_to_body_ratio": {
+          "p25": 0.9997,
+          "median": 1.0526,
+          "p75": 1.2857
+        },
+        "distinct_font_families": {
+          "p25": 2.0,
+          "median": 3.0,
+          "p75": 8.0
+        },
+        "leading_ratio": {
+          "p25": 1.2143,
+          "median": 1.2222,
+          "p75": 1.4157
+        },
+        "mean_chars_per_line": {
+          "p25": 38.0,
+          "median": 38.0,
+          "p75": 67.0
+        },
+        "serif_share": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.7069
+        },
+        "sans_share": {
+          "p25": 0.0004,
+          "median": 0.0161,
+          "p75": 0.964
+        },
+        "black_text_share": {
+          "p25": 0.8612,
+          "median": 0.9811,
+          "p75": 0.9898
+        },
+        "chromatic_text_share": {
+          "p25": 0.0102,
+          "median": 0.0189,
+          "p75": 0.0415
+        },
+        "visual_colorfulness_hs": {
+          "p25": 5.4161,
+          "median": 6.5975,
+          "p75": 14.8427
+        },
+        "booktabs_ratio": {
+          "p25": 0.0,
+          "median": 0.1667,
+          "p75": 0.6196
+        },
+        "words_per_page": {
+          "p25": 83.9,
+          "median": 145.6,
+          "p75": 175.0
+        },
+        "tables_per_page": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.1
+        },
+        "images_per_page": {
+          "p25": 0.1,
+          "median": 0.3,
+          "p75": 0.9
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.3199
+        }
+      }
+    },
+    "official_report": {
+      "count": 323,
+      "mean_quality_score": 81.59,
+      "elite_top20_min_score": 89.85,
+      "monochrome_compliance_rate": 0.1981,
+      "corpus_distribution": {
+        "aspect_ratio": {
+          "p25": 0.7073,
+          "median": 0.7727,
+          "p75": 0.7727
+        },
+        "margin_left_ratio": {
+          "p25": 0.0686,
+          "median": 0.1106,
+          "p75": 0.1177
+        },
+        "margin_right_ratio": {
+          "p25": 0.0697,
+          "median": 0.1052,
+          "p75": 0.1143
+        },
+        "margin_top_ratio": {
+          "p25": 0.0454,
+          "median": 0.0722,
+          "p75": 0.0915
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0386,
+          "median": 0.0454,
+          "p75": 0.0601
+        },
+        "whitespace_ratio": {
+          "p25": 0.5846,
+          "median": 0.7776,
+          "p75": 0.919
+        },
+        "body_font_size_pt": {
+          "p25": 10.0,
+          "median": 11.0,
+          "p75": 12.0
+        },
+        "h1_to_body_ratio": {
+          "p25": 1.1955,
+          "median": 1.4509,
+          "p75": 2.106
+        },
+        "h2_to_body_ratio": {
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 1.0476
+        },
+        "distinct_font_families": {
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 6.0
+        },
+        "leading_ratio": {
+          "p25": 1.2226,
+          "median": 1.333,
+          "p75": 1.5
+        },
+        "mean_chars_per_line": {
+          "p25": 52.0,
+          "median": 73.0,
+          "p75": 90.0
+        },
+        "serif_share": {
+          "p25": 0.0,
+          "median": 0.019,
+          "p75": 0.9348
+        },
+        "sans_share": {
+          "p25": 0.011,
+          "median": 0.2831,
+          "p75": 0.9945
+        },
+        "black_text_share": {
+          "p25": 0.7922,
+          "median": 0.8708,
+          "p75": 0.9436
+        },
+        "chromatic_text_share": {
+          "p25": 0.0243,
+          "median": 0.0638,
+          "p75": 0.1426
+        },
+        "visual_colorfulness_hs": {
+          "p25": 10.2025,
+          "median": 17.9183,
+          "p75": 37.4444
+        },
+        "booktabs_ratio": {
+          "p25": 0.4835,
+          "median": 0.75,
+          "p75": 0.9
+        },
+        "words_per_page": {
+          "p25": 256.5,
+          "median": 311.3,
+          "p75": 379.6
+        },
+        "tables_per_page": {
+          "p25": 0.1,
+          "median": 0.3,
+          "p75": 0.4
+        },
+        "images_per_page": {
+          "p25": 0.1,
+          "median": 0.4,
+          "p75": 1.2
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.9244
+        }
+      },
+      "elite_top20_targets": {
+        "aspect_ratio": {
+          "p25": 0.7727,
+          "median": 0.7727,
+          "p75": 0.7727
+        },
+        "margin_left_ratio": {
+          "p25": 0.0824,
+          "median": 0.1176,
+          "p75": 0.1177
+        },
+        "margin_right_ratio": {
+          "p25": 0.0835,
+          "median": 0.1127,
+          "p75": 0.1136
+        },
+        "margin_top_ratio": {
+          "p25": 0.0461,
+          "median": 0.0642,
+          "p75": 0.0911
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0448,
+          "median": 0.0457,
+          "p75": 0.0589
+        },
+        "whitespace_ratio": {
+          "p25": 0.7648,
+          "median": 0.9001,
+          "p75": 0.9281
+        },
+        "body_font_size_pt": {
+          "p25": 11.0,
+          "median": 11.0,
+          "p75": 12.0
+        },
+        "h1_to_body_ratio": {
+          "p25": 1.3125,
+          "median": 1.4564,
+          "p75": 1.8
+        },
+        "h2_to_body_ratio": {
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 1.032
+        },
+        "distinct_font_families": {
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 5.0
+        },
+        "leading_ratio": {
+          "p25": 1.215,
+          "median": 1.3152,
+          "p75": 1.497
+        },
+        "mean_chars_per_line": {
+          "p25": 60.0,
+          "median": 84.0,
+          "p75": 91.0
+        },
+        "serif_share": {
+          "p25": 0.0,
+          "median": 0.108,
+          "p75": 0.9898
+        },
+        "sans_share": {
+          "p25": 0.0079,
+          "median": 0.1216,
+          "p75": 0.9966
+        },
+        "black_text_share": {
+          "p25": 0.8685,
+          "median": 0.9286,
+          "p75": 0.9637
+        },
+        "chromatic_text_share": {
+          "p25": 0.0159,
+          "median": 0.0449,
+          "p75": 0.1176
+        },
+        "visual_colorfulness_hs": {
+          "p25": 9.8422,
+          "median": 12.0831,
+          "p75": 22.9936
+        },
+        "booktabs_ratio": {
+          "p25": 0.5,
+          "median": 0.8,
+          "p75": 0.8889
+        },
+        "words_per_page": {
+          "p25": 236.0,
+          "median": 299.0,
+          "p75": 356.9
+        },
+        "tables_per_page": {
+          "p25": 0.0,
+          "median": 0.2,
+          "p75": 0.4
+        },
+        "images_per_page": {
+          "p25": 0.1,
+          "median": 0.4,
+          "p75": 1.7
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.5882
+        }
+      }
+    },
+    "academic_paper": {
+      "count": 345,
+      "mean_quality_score": 81.24,
+      "elite_top20_min_score": 85.47,
+      "monochrome_compliance_rate": 0.8667,
+      "corpus_distribution": {
+        "aspect_ratio": {
+          "p25": 0.7071,
+          "median": 0.7727,
+          "p75": 0.7727
+        },
+        "margin_left_ratio": {
+          "p25": 0.095,
+          "median": 0.1177,
+          "p75": 0.121
+        },
+        "margin_right_ratio": {
+          "p25": 0.0927,
+          "median": 0.1152,
+          "p75": 0.119
+        },
+        "margin_top_ratio": {
+          "p25": 0.0642,
+          "median": 0.087,
+          "p75": 0.0935
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0456,
+          "median": 0.0504,
+          "p75": 0.0858
+        },
+        "whitespace_ratio": {
+          "p25": 0.8506,
+          "median": 0.8831,
+          "p75": 0.9058
+        },
+        "body_font_size_pt": {
+          "p25": 10.0,
+          "median": 11.0,
+          "p75": 11.0
+        },
+        "h1_to_body_ratio": {
+          "p25": 0.9963,
+          "median": 1.0062,
+          "p75": 1.1
+        },
+        "h2_to_body_ratio": {
+          "p25": 0.9963,
+          "median": 1.0011,
+          "p75": 1.0062
+        },
+        "distinct_font_families": {
+          "p25": 12.0,
+          "median": 17.0,
+          "p75": 20.0
+        },
+        "leading_ratio": {
+          "p25": 1.2,
+          "median": 1.2328,
+          "p75": 1.3207
+        },
+        "mean_chars_per_line": {
+          "p25": 59.0,
+          "median": 84.0,
+          "p75": 92.0
+        },
+        "serif_share": {
+          "p25": 0.8026,
+          "median": 0.9116,
+          "p75": 0.9581
+        },
+        "sans_share": {
+          "p25": 0.0,
+          "median": 0.0013,
+          "p75": 0.0254
+        },
+        "black_text_share": {
+          "p25": 0.9683,
+          "median": 0.9878,
+          "p75": 0.9976
+        },
+        "chromatic_text_share": {
+          "p25": 0.0,
+          "median": 0.0083,
+          "p75": 0.0266
+        },
+        "visual_colorfulness_hs": {
+          "p25": 0.2907,
+          "median": 2.7823,
+          "p75": 4.9233
+        },
+        "booktabs_ratio": {
+          "p25": 0.6,
+          "median": 0.8,
+          "p75": 0.9091
+        },
+        "words_per_page": {
+          "p25": 399.5,
+          "median": 493.6,
+          "p75": 636.2
+        },
+        "tables_per_page": {
+          "p25": 0.1,
+          "median": 0.3,
+          "p75": 0.5
+        },
+        "images_per_page": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.3
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.3279
+        }
+      },
+      "elite_top20_targets": {
+        "aspect_ratio": {
+          "p25": 0.7071,
+          "median": 0.7071,
+          "p75": 0.7727
+        },
+        "margin_left_ratio": {
+          "p25": 0.117,
+          "median": 0.1184,
+          "p75": 0.1275
+        },
+        "margin_right_ratio": {
+          "p25": 0.1139,
+          "median": 0.1163,
+          "p75": 0.1233
+        },
+        "margin_top_ratio": {
+          "p25": 0.0774,
+          "median": 0.09,
+          "p75": 0.0942
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0453,
+          "median": 0.0499,
+          "p75": 0.0829
+        },
+        "whitespace_ratio": {
+          "p25": 0.8758,
+          "median": 0.8973,
+          "p75": 0.9182
+        },
+        "body_font_size_pt": {
+          "p25": 10.0,
+          "median": 11.0,
+          "p75": 12.0
+        },
+        "h1_to_body_ratio": {
+          "p25": 1.1873,
+          "median": 1.1955,
+          "p75": 1.2379
+        },
+        "h2_to_body_ratio": {
+          "p25": 0.9963,
+          "median": 1.0,
+          "p75": 1.0062
+        },
+        "distinct_font_families": {
+          "p25": 4.0,
+          "median": 11.0,
+          "p75": 19.0
+        },
+        "leading_ratio": {
+          "p25": 1.2045,
+          "median": 1.2771,
+          "p75": 1.4995
+        },
+        "mean_chars_per_line": {
+          "p25": 79.0,
+          "median": 88.0,
+          "p75": 92.0
+        },
+        "serif_share": {
+          "p25": 0.8044,
+          "median": 0.9315,
+          "p75": 0.971
+        },
+        "sans_share": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0474
+        },
+        "black_text_share": {
+          "p25": 0.9706,
+          "median": 0.9886,
+          "p75": 0.9966
+        },
+        "chromatic_text_share": {
+          "p25": 0.0,
+          "median": 0.0057,
+          "p75": 0.0269
+        },
+        "visual_colorfulness_hs": {
+          "p25": 0.7798,
+          "median": 2.4572,
+          "p75": 5.6803
+        },
+        "booktabs_ratio": {
+          "p25": 0.7273,
+          "median": 0.8571,
+          "p75": 0.9412
+        },
+        "words_per_page": {
+          "p25": 305.8,
+          "median": 384.8,
+          "p75": 484.6
+        },
+        "tables_per_page": {
+          "p25": 0.1,
+          "median": 0.2,
+          "p75": 0.4
+        },
+        "images_per_page": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.4
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        }
+      }
+    },
+    "consulting_deck": {
+      "count": 81,
+      "mean_quality_score": 81.76,
+      "elite_top20_min_score": 90.32,
+      "monochrome_compliance_rate": 0.0988,
+      "corpus_distribution": {
+        "aspect_ratio": {
+          "p25": 1.4141,
+          "median": 1.7778,
+          "p75": 1.7778
+        },
+        "margin_left_ratio": {
+          "p25": 0.0289,
+          "median": 0.0394,
+          "p75": 0.0524
+        },
+        "margin_right_ratio": {
+          "p25": 0.0248,
+          "median": 0.0357,
+          "p75": 0.0561
+        },
+        "margin_top_ratio": {
+          "p25": 0.0381,
+          "median": 0.0533,
+          "p75": 0.0796
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0226,
+          "median": 0.0333,
+          "p75": 0.0502
+        },
+        "whitespace_ratio": {
+          "p25": 0.4281,
+          "median": 0.5613,
+          "p75": 0.6414
+        },
+        "body_font_size_pt": {
+          "p25": 9.0,
+          "median": 10.0,
+          "p75": 12.5
+        },
+        "h1_to_body_ratio": {
+          "p25": 2.0,
+          "median": 2.5714,
+          "p75": 3.4309
+        },
+        "h2_to_body_ratio": {
+          "p25": 1.1111,
+          "median": 1.404,
+          "p75": 1.83
+        },
+        "distinct_font_families": {
+          "p25": 2.0,
+          "median": 3.0,
+          "p75": 4.0
+        },
+        "leading_ratio": {
+          "p25": 1.2,
+          "median": 1.22,
+          "p75": 1.3677
+        },
+        "mean_chars_per_line": {
+          "p25": 36.0,
+          "median": 48.0,
+          "p75": 53.0
+        },
+        "serif_share": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        },
+        "sans_share": {
+          "p25": 0.5329,
+          "median": 0.995,
+          "p75": 1.0
+        },
+        "black_text_share": {
+          "p25": 0.0462,
+          "median": 0.6634,
+          "p75": 0.9018
+        },
+        "chromatic_text_share": {
+          "p25": 0.0191,
+          "median": 0.0977,
+          "p75": 0.2236
+        },
+        "visual_colorfulness_hs": {
+          "p25": 24.7038,
+          "median": 36.5215,
+          "p75": 51.7953
+        },
+        "booktabs_ratio": {
+          "p25": 0.4918,
+          "median": 0.5536,
+          "p75": 0.7727
+        },
+        "words_per_page": {
+          "p25": 80.3,
+          "median": 163.2222,
+          "p75": 318.0
+        },
+        "tables_per_page": {
+          "p25": 0.1,
+          "median": 0.2,
+          "p75": 0.4
+        },
+        "images_per_page": {
+          "p25": 0.9333,
+          "median": 1.7,
+          "p75": 3.0
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.6268
+        }
+      },
+      "elite_top20_targets": {
+        "aspect_ratio": {
+          "p25": 1.3333,
+          "median": 1.7778,
+          "p75": 1.7778
+        },
+        "margin_left_ratio": {
+          "p25": 0.0411,
+          "median": 0.045,
+          "p75": 0.0529
+        },
+        "margin_right_ratio": {
+          "p25": 0.04,
+          "median": 0.0444,
+          "p75": 0.0556
+        },
+        "margin_top_ratio": {
+          "p25": 0.0532,
+          "median": 0.06,
+          "p75": 0.0816
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0199,
+          "median": 0.0333,
+          "p75": 0.0574
+        },
+        "whitespace_ratio": {
+          "p25": 0.626,
+          "median": 0.6414,
+          "p75": 0.7324
+        },
+        "body_font_size_pt": {
+          "p25": 11.0,
+          "median": 12.5,
+          "p75": 15.0
+        },
+        "h1_to_body_ratio": {
+          "p25": 1.7475,
+          "median": 2.64,
+          "p75": 2.7984
+        },
+        "h2_to_body_ratio": {
+          "p25": 1.2939,
+          "median": 1.6,
+          "p75": 1.9964
+        },
+        "distinct_font_families": {
+          "p25": 2.0,
+          "median": 2.0,
+          "p75": 3.0
+        },
+        "leading_ratio": {
+          "p25": 1.203,
+          "median": 1.22,
+          "p75": 1.2318
+        },
+        "mean_chars_per_line": {
+          "p25": 34.0,
+          "median": 51.0,
+          "p75": 52.0
+        },
+        "serif_share": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        },
+        "sans_share": {
+          "p25": 0.892,
+          "median": 1.0,
+          "p75": 1.0
+        },
+        "black_text_share": {
+          "p25": 0.4234,
+          "median": 0.8062,
+          "p75": 0.9907
+        },
+        "chromatic_text_share": {
+          "p25": 0.004,
+          "median": 0.0464,
+          "p75": 0.1542
+        },
+        "visual_colorfulness_hs": {
+          "p25": 18.3405,
+          "median": 30.1278,
+          "p75": 50.5233
+        },
+        "booktabs_ratio": {
+          "p25": 0.4231,
+          "median": 0.5,
+          "p75": 0.5
+        },
+        "words_per_page": {
+          "p25": 43.0,
+          "median": 73.6,
+          "p75": 113.8
+        },
+        "tables_per_page": {
+          "p25": 0.0667,
+          "median": 0.1667,
+          "p75": 0.3
+        },
+        "images_per_page": {
+          "p25": 0.0667,
+          "median": 1.4667,
+          "p75": 5.2
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        }
+      }
+    },
+    "word_document": {
+      "count": 242,
+      "mean_quality_score": 95.35,
+      "elite_top20_min_score": 99.16,
+      "monochrome_compliance_rate": 0.3595,
+      "corpus_distribution": {
+        "aspect_ratio": {
+          "p25": 0.7071,
+          "median": 0.7071,
+          "p75": 0.7071
+        },
+        "margin_left_ratio": {
+          "p25": 0.121,
+          "median": 0.121,
+          "p75": 0.121
+        },
+        "margin_right_ratio": {
+          "p25": 0.121,
+          "median": 0.121,
+          "p75": 0.121
+        },
+        "margin_top_ratio": {
+          "p25": 0.0855,
+          "median": 0.0855,
+          "p75": 0.0855
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0855,
+          "median": 0.0855,
+          "p75": 0.0855
+        },
+        "whitespace_ratio": {
+          "p25": 0.7989,
+          "median": 0.7989,
+          "p75": 0.7989
+        },
+        "body_font_size_pt": {
+          "p25": 10.5,
+          "median": 10.5,
+          "p75": 10.5
+        },
+        "h1_to_body_ratio": {
+          "p25": 1.5238,
+          "median": 1.5238,
+          "p75": 1.5238
+        },
+        "h2_to_body_ratio": {
+          "p25": 1.0476,
+          "median": 1.2381,
+          "p75": 1.2381
+        },
+        "distinct_font_families": {
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 2.0
+        },
+        "leading_ratio": {
+          "p25": 1.15,
+          "median": 1.25,
+          "p75": 1.25
+        },
+        "mean_chars_per_line": {
+          "p25": 85.9619,
+          "median": 85.9619,
+          "p75": 85.9619
+        },
+        "serif_share": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0021
+        },
+        "sans_share": {
+          "p25": 0.9971,
+          "median": 1.0,
+          "p75": 1.0
+        },
+        "black_text_share": {
+          "p25": 0.3501,
+          "median": 0.5563,
+          "p75": 0.815
+        },
+        "chromatic_text_share": {
+          "p25": 0.0012,
+          "median": 0.0017,
+          "p75": 0.0033
+        },
+        "visual_colorfulness_hs": {
+          "p25": 4.0452,
+          "median": 4.0648,
+          "p75": 4.2594
+        },
+        "booktabs_ratio": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        },
+        "words_per_page": {
+          "p25": 338.4,
+          "median": 355.4524,
+          "p75": 368.2902
+        },
+        "tables_per_page": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0909
+        },
+        "images_per_page": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        }
+      },
+      "elite_top20_targets": {
+        "aspect_ratio": {
+          "p25": 0.7071,
+          "median": 0.7071,
+          "p75": 0.7071
+        },
+        "margin_left_ratio": {
+          "p25": 0.121,
+          "median": 0.121,
+          "p75": 0.121
+        },
+        "margin_right_ratio": {
+          "p25": 0.121,
+          "median": 0.121,
+          "p75": 0.121
+        },
+        "margin_top_ratio": {
+          "p25": 0.0855,
+          "median": 0.0855,
+          "p75": 0.0855
+        },
+        "margin_bottom_ratio": {
+          "p25": 0.0855,
+          "median": 0.0855,
+          "p75": 0.0855
+        },
+        "whitespace_ratio": {
+          "p25": 0.7989,
+          "median": 0.7989,
+          "p75": 0.7989
+        },
+        "body_font_size_pt": {
+          "p25": 10.5,
+          "median": 10.5,
+          "p75": 10.5
+        },
+        "h1_to_body_ratio": {
+          "p25": 1.5238,
+          "median": 1.5238,
+          "p75": 1.5238
+        },
+        "h2_to_body_ratio": {
+          "p25": 1.2381,
+          "median": 1.2381,
+          "p75": 1.2381
+        },
+        "distinct_font_families": {
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 1.0
+        },
+        "leading_ratio": {
+          "p25": 1.25,
+          "median": 1.25,
+          "p75": 1.25
+        },
+        "mean_chars_per_line": {
+          "p25": 85.9619,
+          "median": 85.9619,
+          "p75": 85.9619
+        },
+        "serif_share": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        },
+        "sans_share": {
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 1.0
+        },
+        "black_text_share": {
+          "p25": 0.7395,
+          "median": 0.8362,
+          "p75": 0.9207
+        },
+        "chromatic_text_share": {
+          "p25": 0.0011,
+          "median": 0.0016,
+          "p75": 0.0021
+        },
+        "visual_colorfulness_hs": {
+          "p25": 4.0409,
+          "median": 4.0582,
+          "p75": 4.0789
+        },
+        "booktabs_ratio": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        },
+        "words_per_page": {
+          "p25": 344.3333,
+          "median": 357.7778,
+          "p75": 369.2
+        },
+        "tables_per_page": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        },
+        "images_per_page": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        },
+        "em_dash_per_1k_words": {
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0
+        }
+      }
+    }
+  },
+  "recommended_production_tokens": {
+    "monochrome_research_report_pdf": {
+      "page_size": "A4 (210mm x 297mm)",
+      "margins_mm": {
+        "top": 22,
+        "bottom": 22,
+        "left": 24,
+        "right": 24
+      },
+      "body_font": "Georgia / Source Serif 4 / Liberation Serif, 10.5pt",
+      "heading_font": "Inter / Liberation Sans / Source Sans 3, bold",
+      "h1_size_pt": 18.0,
+      "h2_size_pt": 13.5,
+      "h3_size_pt": 11.5,
+      "line_height": 1.38,
+      "target_chars_per_line": "65-78",
+      "prose_color": "#000000",
+      "background_color": "#FFFFFF",
+      "table_style": "booktabs_monochrome (1.5pt solid #000 top/bottom, 0.75pt #000 header rule, 0 vertical rules, #FFFFFF header/body, optional #F5F5F5 subtle row stripe)",
+      "chart_palette": "restrained colour strictly inside charts/visualisations (colorblind-safe Okabe-Ito / muted navy-teal-amber-slate)",
+      "em_dash_policy": "STRICT ZERO (0 em dashes across HTML and PDF)"
+    },
+    "academic_paper_pdf": {
+      "page_size": "US Letter or A4",
+      "margins_mm": {
+        "top": 25,
+        "bottom": 25,
+        "left": 25,
+        "right": 25
+      },
+      "body_font": "Serif (10pt-10.5pt), leading 1.30-1.40",
+      "table_style": "booktabs_monochrome (zero vertical lines, pure black rules)"
+    },
+    "word_report_docx": {
+      "page_size": "Letter or A4",
+      "margins_in": {
+        "top": 1.0,
+        "bottom": 1.0,
+        "left": 1.0,
+        "right": 1.0
+      },
+      "body_font": "Georgia or Calibri 10.5-11pt, #000000, line_spacing 1.25",
+      "table_style": "Monochrome horizontal rules only, white/light-gray header, zero vertical gridlines"
+    },
+    "executive_consulting_deck_pptx": {
+      "aspect_ratio": "16:9 widescreen (13.333in x 7.5in)",
+      "margins_in": {
+        "top": 0.45,
+        "bottom": 0.45,
+        "left": 0.6,
+        "right": 0.6
+      },
+      "action_title_pt": "18-22pt bold (1-2 lines, states the takeaway)",
+      "body_font_pt": "12-14pt clean sans-serif",
+      "target_words_per_slide": "45-100 words (hard ceiling 140)",
+      "whitespace_target": ">= 55%"
+    }
+  }
+}
